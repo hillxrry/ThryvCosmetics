@@ -1,0 +1,14 @@
+{
+  "name": "Thryv Cosmetics",
+  "short_name": "Thryv",
+  "description": "Luxury makeup, skincare and hair care",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2A171C",
+  "theme_color": "#2A171C",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
